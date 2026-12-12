@@ -1,0 +1,72 @@
+=== 1. TABLERO POR ESTADO ===
+  Total de procesos      : 267
+  Respondiendo (True)    : 266
+  No responden (False)   : 1
+  Total de hilos activos : 3904
+Estado sección 1: OK
+
+=== 2. PROCESOS POR DUEÑO ===
+  Usuario (sin permiso)                : 147 procesos
+  Usuario SEBAS\YSER                   : 120 procesos
+Estado sección 2: OK
+
+=== 3. LOS QUE MÁS CONSUMEN (TOP 5) ===
+--- Top 5 por Tiempo de CPU (s) ---
+  PID 15656  | OneDrive             | CPU: 2633,48 s
+  PID 7120   | OneDrive.Sync.Service | CPU: 2520,42 s
+  PID 7784   | explorer             | CPU: 856,03 s
+  PID 5252   | VirtualBoxVM         | CPU: 747,62 s
+  PID 17272  | chrome               | CPU: 134,06 s
+--- Top 5 por Memoria Física (MB) ---
+  PID 5252   | VirtualBoxVM         | RAM: 3421,02 MB
+  PID 15656  | OneDrive             | RAM: 622,28 MB
+  PID 17272  | chrome               | RAM: 502,23 MB
+  PID 15828  | Code                 | RAM: 393,79 MB
+  PID 3360   | Memory Compression   | RAM: 385,11 MB
+--- Top 5 por Hilos (Threads) ---
+  PID 4      | System               | Hilos: 422
+  PID 3816   | QHActiveDefense      | Hilos: 101
+  PID 7784   | explorer             | Hilos: 93
+  PID 16156  | Code                 | Hilos: 77
+  PID 5332   | QHSafeTray           | Hilos: 73
+Estado sección 3: OK
+
+=== 4. ZOMBIS, HUÉRFANOS Y SIN RESPUESTA ===
+  Procesos que no responden (Responding=False): 1 (Umbral: 1)
+    [NO RESPONDE] PID: 5304   | PPID: 1704   | Usuario: SEBAS\YSER | Nombre: SystemSettings
+  Procesos huérfanos (ParentId inexistente): 7
+    [HUÉRFANO] PID: 9220   | PPID: 10160  | Nombre: BraveCrashHandler
+    [HUÉRFANO] PID: 12304  | PPID: 10160  | Nombre: BraveCrashHandler64
+    [HUÉRFANO] PID: 4028   | PPID: 2012   | Nombre: CCXProcess
+    [HUÉRFANO] PID: 1408   | PPID: 1392   | Nombre: csrss
+    [HUÉRFANO] PID: 16820  | PPID: 11308  | Nombre: EEventManager
+Estado sección 4: ALERTA (Sin respuesta >= 1)
+
+=== 5. PLATOS DE LA CASA (SERVICIOS) ===
+  Servicios en marcha (Running) : 126
+  Servicios automáticos caídos  : 11
+    [DETENIDO] brave (Servicio de Brave Update (brave))
+    [DETENIDO] DeviceInstall (Servicio de instalación de dispositivos)
+    [DETENIDO] edgeupdate (Microsoft Edge Update Service (edgeupdate))
+    [DETENIDO] GoogleUpdaterInternalService159.0.8140.0 (Servicio interno de la herramienta de actualización de Google (GoogleUpdaterInternalService159.0.8140.0))
+    [DETENIDO] GoogleUpdaterService159.0.8140.0 (Servicio de herramienta de actualización de Google (GoogleUpdaterService159.0.8140.0))
+Estado sección 5: ALERTA
+
+=== 6. AGENDA (TAREAS PROGRAMADAS) ===
+  [LISTA] ArcProUpdater (Ruta: \)
+  [LISTA] OneDrive Per-Machine Standalone Update Task (Ruta: \)
+  [LISTA] OneDrive Reporting Task-S-1-5-21-2034326255-816375835-3377132011-1001 (Ruta: \)
+  [LISTA] OneDrive Startup Task-S-1-5-21-2034326255-816375835-3377132011-1001 (Ruta: \)
+  [LISTA] Opera scheduled assistant Autoupdate 1744394339 (Ruta: \)
+Estado sección 6: OK
+
+==========================================
+=== 7. VEREDICTO FINAL ===
+  1. Tablero por estado : OK
+  2. Por dueño          : OK
+  3. Mayor consumo      : OK
+  4. Zombis y padre     : ALERTA
+  5. Platos de la casa  : ALERTA
+  6. Agenda             : OK
+==========================================
+RESULTADO GLOBAL: ALERTA (2 secciones en alerta) -> Código salida: 1
