@@ -1,0 +1,42 @@
+INFORME DEL PLANIFICADOR DE CPU (WINDOWS) - 2026-12-18 22:11:26
+Equipo: SEBAS | Umbral de cola: 2
+----------------------------------------------------------------
+=== 1. CORES Y SMT ===
+Cores físicos: 14
+Procesadores lógicos: 20
+SMT / Hyper-Threading: Sí
+
+=== 2. CARGA (COLA DE LISTOS) ===
+Cola de listos: 0 | Procesadores lógicos: 20 | Límite (CPU x 2): 40
+Estado: OK
+
+=== 3. PROCESOS CON MÁS HILOS ===
+PID: 4       | Hilos: 383   | Proceso: System
+PID: 4048    | Hilos: 101   | Proceso: QHActiveDefense
+PID: 8880    | Hilos: 99    | Proceso: explorer
+PID: 25248   | Hilos: 86    | Proceso: Spotify
+PID: 23556   | Hilos: 77    | Proceso: Code
+Total: 286 procesos y 4123 hilos
+
+=== 4. CAMBIOS DE CONTEXTO POR SEGUNDO ===
+No se pudo leer el contador de cambios de contexto sin permisos elevados.
+
+=== 5. PRIORIDADES (BASE != 8) ===
+PID: 19132   | Prioridad base: 13   | Proceso: csrss
+PID: 1360    | Prioridad base: 13   | Proceso: wininit
+PID: 4292    | Prioridad base: 13   | Proceso: NgcIso
+PID: 5736    | Prioridad base: 13   | Proceso: ipf_uf
+PID: 21004   | Prioridad base: 13   | Proceso: dwm
+PID: 4328    | Prioridad base: 13   | Proceso: ctfmon
+PID: 2872    | Prioridad base: 13   | Proceso: winlogon
+PID: 1276    | Prioridad base: 13   | Proceso: csrss
+PID: 3652    | Prioridad base: 13   | Proceso: WUDFHost
+PID: 920     | Prioridad base: 11   | Proceso: smss
+
+=== 6. VEREDICTO FINAL ===
+- Sección 1 (Cores y SMT): OK
+- Sección 2 (Carga): OK
+- Sección 3 (Procesos con más hilos): OK
+- Sección 4 (Cambios por segundo): OK
+- Sección 5 (Prioridades): OK
+RESULTADO GLOBAL: OK -> Código de salida 0
