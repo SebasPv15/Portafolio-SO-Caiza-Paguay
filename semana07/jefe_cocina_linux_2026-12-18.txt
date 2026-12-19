@@ -1,0 +1,46 @@
+INFORME DEL PLANIFICADOR DE CPU (LINUX) - 2026-12-18 21:52:02
+Equipo: sebas15-VirtualBox | Umbral de carga: 1.0
+----------------------------------------------------------------
+=== 1. CORES Y SMT ===
+CPU lógicas: 2
+Cores físicos por socket: 2
+Hilos de hardware por core: 1 (SMT: No)
+
+=== 2. CARGA DEL SISTEMA ===
+Carga (1, 5, 15 min): 0.35, 2.72, 2.21 | CPU lógicas: 2 | Límite (CPU x 1.0): 2,00
+Estado: OK
+
+=== 3. PROCESOS CON MÁS HILOS ===
+PID: 2074    | Hilos: 21    | Proceso: gnome-shell
+PID: 5843    | Hilos: 18    | Proceso: ptyxis
+PID: 804     | Hilos: 12    | Proceso: snapd
+PID: 3444    | Hilos: 11    | Proceso: mutter-x11-fram
+PID: 5495    | Hilos: 11    | Proceso: gjs
+Total: 220 procesos y 614 hilos
+
+=== 4. CAMBIOS DE CONTEXTO INVOLUNTARIOS ===
+PID: 2074    | Cambios invol.: 16665      | Proceso: gnome-shell
+PID: 1       | Cambios invol.: 8586       | Proceso: systemd
+PID: 1637    | Cambios invol.: 7420       | Proceso: dbus-daemon
+PID: 780     | Cambios invol.: 7164       | Proceso: dbus-daemon
+PID: 1547    | Cambios invol.: 2520       | Proceso: systemd
+
+=== 5. PRIORIDADES Y PLANIFICACIÓN ===
+PID: 4       | Clase: TS   | Nice: -20  | Proceso: kworker/R-rcu_gp
+PID: 5       | Clase: TS   | Nice: -20  | Proceso: kworker/R-sync_wq
+PID: 6       | Clase: TS   | Nice: -20  | Proceso: kworker/R-kvfree_rcu_reclaim
+PID: 7       | Clase: TS   | Nice: -20  | Proceso: kworker/R-slub_flushwq
+PID: 8       | Clase: TS   | Nice: -20  | Proceso: kworker/R-netns
+PID: 13      | Clase: TS   | Nice: -20  | Proceso: kworker/R-mm_percpu_wq
+PID: 18      | Clase: FF   | Nice: -    | Proceso: migration/0
+PID: 20      | Clase: FF   | Nice: -    | Proceso: idle_inject/0
+PID: 23      | Clase: FF   | Nice: -    | Proceso: idle_inject/1
+PID: 24      | Clase: FF   | Nice: -    | Proceso: migration/1
+
+=== 6. VEREDICTO FINAL ===
+- Sección 1 (Cores y SMT): OK
+- Sección 2 (Carga): OK
+- Sección 3 (Procesos con más hilos): OK
+- Sección 4 (Cambios involuntarios): OK
+- Sección 5 (Prioridades): OK
+RESULTADO GLOBAL: OK -> Código de salida 0
