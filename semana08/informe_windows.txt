@@ -1,0 +1,27 @@
+Tareas leídas: 5
+
+--- Lanzamiento de tareas (PPID script: 10704) ---
+[1] PID 35224 PPID 10704 Start-Sleep -Seconds 2
+[2] PID 3608 PPID 10704 Get-ChildItem $env:WINDIR | Out-Null
+[3] PID 7440 PPID 10704 Get-Process -Id $PID | Out-Null
+[4] PID 23164 PPID 10704 Get-Item C:\carpeta\que\no\existe
+[5] PID 32604 PPID 10704 Start-Sleep -Seconds 1; exit 3
+
+--- Esperando finalización de tareas ---
+Finalizó tarea [2] (PID 3608) -> código: 0 | duración: 0,63s
+Finalizó tarea [3] (PID 7440) -> código: 0 | duración: 0,57s
+[31;1mGet-Item: [31;1mNo se encuentra la ruta de acceso 'C:\carpeta\que\no\existe' porque no existe.[0m
+Finalizó tarea [4] (PID 23164) -> código: 1 | duración: 0,71s
+Finalizó tarea [5] (PID 32604) -> código: 3 | duración: 1,63s
+Finalizó tarea [1] (PID 35224) -> código: 0 | duración: 2,61s
+
+================================================================================
+N   | PID      | CÓDIGO | DURACIÓN | TAREA
+--------------------------------------------------------------------------------
+1   | 35224    | 0      | 2,61s    | Start-Sleep -Seconds 2
+2   | 3608     | 0      | 0,63s    | Get-ChildItem $env:WINDIR | Out-Null
+3   | 7440     | 0      | 0,57s    | Get-Process -Id $PID | Out-Null
+4   | 23164    | 1      | 0,71s    | Get-Item C:\carpeta\que\no\existe
+5   | 32604    | 3      | 1,63s    | Start-Sleep -Seconds 1; exit 3
+================================================================================
+VEREDICTO: ERROR (2 tarea(s) terminaron con código distinto de 0)

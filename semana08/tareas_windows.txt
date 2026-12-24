@@ -1,0 +1,6 @@
+# tareas_windows.txt · una orden de PowerShell por línea (las líneas con # se ignoran)
+Start-Sleep -Seconds 2
+Get-ChildItem $env:WINDIR | Out-Null
+Get-Process -Id $PID | Out-Null
+Get-Item C:\carpeta\que\no\existe
+Start-Sleep -Seconds 1; exit 3
