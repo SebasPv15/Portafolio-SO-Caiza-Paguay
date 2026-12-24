@@ -1,0 +1,6 @@
+# tareas_linux.txt · una orden por línea (las líneas con # se ignoran)
+sleep 2
+ls /etc > /dev/null
+grep -q root /etc/passwd
+ls /carpeta/que/no/existe
+sleep 1; exit 3
